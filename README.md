@@ -1,1 +1,1 @@
-Git Lab Demo Projecd
+Git Lab Demo Projects
